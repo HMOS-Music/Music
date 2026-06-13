@@ -1,0 +1,11 @@
+{
+  "app": {
+    "bundleName": "com.hmos.music",
+    "patchVersionCode": 2000028,
+    "versionCode": 10550
+  },
+  "module": {
+    "name": "entry",
+    "type": "hotreload"
+  }
+}

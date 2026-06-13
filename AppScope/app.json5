@@ -1,0 +1,14 @@
+{
+  "app": {
+    "bundleName": "com.hmos.music",
+    "vendor": "chenlvin",
+    "versionCode": 10000,
+    "versionName": "1.0.0",
+    "icon": "$media:appIcon_startwindow",
+    "label": "$string:app_name",
+    "multiAppMode": {
+      "multiAppModeType": "appClone",
+      "maxCount": 2
+    }
+  }
+}
